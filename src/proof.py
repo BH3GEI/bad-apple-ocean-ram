@@ -68,7 +68,7 @@ ax2.text(0, 1.0, '② 链路参数与容量', color='#ffaa3c', fontsize=18, va='
 sent = inj['packets'] + st['fwd'] + st['regen']; runloss = max(0, sent - rx) / sent
 fbp = max(t.get('fbuf', 0) for t in ticks)
 rows = [('跨太平洋往返（中国端—新泽西）', '≈ 300 ms；前期测试丢包率约 9–10%'),
-        ('本次实跑总体丢包率（未返回分片 / 发出分片）', '%.2f%%' % (runloss * 100)),
+        ('本次实测总体丢包率（未返回分片 / 发出分片）', '%.2f%%' % (runloss * 100)),
         ('北美往返（新泽西—圣何塞）', '78.6 ms，丢包率 0.05%'),
         ('单圈 = 跨洋往返 + 北美往返 × 6', '中位 %.0f ms（空载约 730 ms，差值为排队时延）' % loop),
         ('稳态速率（单向）', '≈ %.1f Mbit/s' % (inj['wire_bytes'] * 8 / (loop / 1000) / 1e6)),
